@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hermes Hot News Search"
+  short_description: "Find hot topics and source links"
+  default_prompt: "Use $hermes-hot-news-search to search a keyword on Zhiwei Data and return ranked topics with source links."
+
+policy:
+  allow_implicit_invocation: true
